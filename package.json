@@ -1,0 +1,15 @@
+{
+  "name": "codex-on-claude",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Dependency-free local text-only Claude delegation launcher.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test bridge.test.mjs",
+    "preflight": "node preflight.mjs"
+  },
+  "license": "MIT"
+}
